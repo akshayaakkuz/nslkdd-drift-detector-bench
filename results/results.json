@@ -1,0 +1,361 @@
+{
+  "table": [
+    {
+      "strategy": "static",
+      "seeds": 5,
+      "accuracy_mean": 0.9140506002773192,
+      "accuracy_std": 0.017459305293180398,
+      "alarms_mean": 0.0,
+      "alarms_std": 0.0,
+      "model_updates_mean": 0.0,
+      "model_updates_std": 0.0,
+      "accuracy_before_mean": 0.9429575194464881,
+      "accuracy_before_std": 0.019368566442591835,
+      "accuracy_after_mean": 0.7589336408800568,
+      "accuracy_after_std": 0.01310535781058289,
+      "false_alarms_mean": 0.0,
+      "false_alarms_std": 0.0,
+      "detection_delay_mean": null,
+      "detection_delay_std": null,
+      "detected_runs": 0
+    },
+    {
+      "strategy": "continual",
+      "seeds": 5,
+      "accuracy_mean": 0.9521352871088442,
+      "accuracy_std": 0.0002867016959177878,
+      "alarms_mean": 0.0,
+      "alarms_std": 0.0,
+      "model_updates_mean": 143517.0,
+      "model_updates_std": 0.0,
+      "accuracy_before_mean": 0.9556958990849198,
+      "accuracy_before_std": 0.00027844575039485904,
+      "accuracy_after_mean": 0.933028743789922,
+      "accuracy_after_std": 0.0009959859617236226,
+      "false_alarms_mean": 0.0,
+      "false_alarms_std": 0.0,
+      "detection_delay_mean": null,
+      "detection_delay_std": null,
+      "detected_runs": 0
+    },
+    {
+      "strategy": "ddm",
+      "seeds": 5,
+      "accuracy_mean": 0.9347073865813806,
+      "accuracy_std": 0.0254237510057679,
+      "alarms_mean": 3.4,
+      "alarms_std": 2.8705400188814645,
+      "model_updates_mean": 6847.4,
+      "model_updates_std": 5782.9091848307635,
+      "accuracy_before_mean": 0.9488563563770429,
+      "accuracy_before_std": 0.021876633353616913,
+      "accuracy_after_mean": 0.8587828246983676,
+      "accuracy_after_std": 0.05291443162691101,
+      "false_alarms_mean": 0.6,
+      "false_alarms_std": 0.7999999999999999,
+      "detection_delay_mean": 6849.6,
+      "detection_delay_std": 6955.642532505534,
+      "detected_runs": 5
+    },
+    {
+      "strategy": "eddm",
+      "seeds": 5,
+      "accuracy_mean": 0.9393117191691577,
+      "accuracy_std": 0.005302329901811183,
+      "alarms_mean": 13.0,
+      "alarms_std": 4.560701700396552,
+      "model_updates_mean": 25839.6,
+      "model_updates_std": 8994.600771574023,
+      "accuracy_before_mean": 0.9517727096128888,
+      "accuracy_before_std": 0.004786554293418755,
+      "accuracy_after_mean": 0.8724449964513841,
+      "accuracy_after_std": 0.010192878386815214,
+      "false_alarms_mean": 6.6,
+      "false_alarms_std": 3.3823069050575527,
+      "detection_delay_mean": 4594.6,
+      "detection_delay_std": 2314.1234712089154,
+      "detected_runs": 5
+    },
+    {
+      "strategy": "page_hinkley",
+      "seeds": 5,
+      "accuracy_mean": 0.9382958116460072,
+      "accuracy_std": 0.012014110221849077,
+      "alarms_mean": 1.2,
+      "alarms_std": 0.4,
+      "model_updates_mean": 2418.8,
+      "model_updates_std": 807.1122350701914,
+      "accuracy_before_mean": 0.9467319153860778,
+      "accuracy_before_std": 0.012330718547086535,
+      "accuracy_after_mean": 0.8930269694819021,
+      "accuracy_after_std": 0.02008912410513109,
+      "false_alarms_mean": 0.2,
+      "false_alarms_std": 0.4,
+      "detection_delay_mean": 284.4,
+      "detection_delay_std": 50.20597573994554,
+      "detected_runs": 5
+    }
+  ],
+  "per_seed": {
+    "static": [
+      {
+        "strategy": "static",
+        "accuracy": 0.9135433432973097,
+        "alarms": 0,
+        "model_updates": 0,
+        "accuracy_before": 0.9445909417803973,
+        "accuracy_after": 0.7469393186657204,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "static",
+        "accuracy": 0.9317223743528641,
+        "alarms": 0,
+        "model_updates": 0,
+        "accuracy_before": 0.9595364254833724,
+        "accuracy_after": 0.7824698367636622,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "static",
+        "accuracy": 0.9248242368499899,
+        "alarms": 0,
+        "model_updates": 0,
+        "accuracy_before": 0.9570482669686624,
+        "accuracy_after": 0.7519073811213627,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "static",
+        "accuracy": 0.9188597866454845,
+        "alarms": 0,
+        "model_updates": 0,
+        "accuracy_before": 0.94775693749845,
+        "accuracy_after": 0.7637952448545068,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "static",
+        "accuracy": 0.8813032602409471,
+        "alarms": 0,
+        "model_updates": 0,
+        "accuracy_before": 0.9058550255015582,
+        "accuracy_after": 0.749556422995032,
+        "false_alarms": 0,
+        "detection_delay": null
+      }
+    ],
+    "continual": [
+      {
+        "strategy": "continual",
+        "accuracy": 0.9518523937930699,
+        "alarms": 0,
+        "model_updates": 143517,
+        "accuracy_before": 0.9554776685706728,
+        "accuracy_after": 0.9323988644428672,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "continual",
+        "accuracy": 0.9526397569625898,
+        "alarms": 0,
+        "model_updates": 143517,
+        "accuracy_before": 0.9562299025402362,
+        "accuracy_after": 0.933374733853797,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "continual",
+        "accuracy": 0.9519081363183456,
+        "alarms": 0,
+        "model_updates": 143517,
+        "accuracy_before": 0.9555768642589668,
+        "accuracy_after": 0.9322214336408801,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "continual",
+        "accuracy": 0.9520265891845565,
+        "alarms": 0,
+        "model_updates": 143517,
+        "accuracy_before": 0.9557008588693345,
+        "accuracy_after": 0.9323101490418737,
+        "false_alarms": 0,
+        "detection_delay": null
+      },
+      {
+        "strategy": "continual",
+        "accuracy": 0.9522495592856596,
+        "alarms": 0,
+        "model_updates": 143517,
+        "accuracy_before": 0.9554942011853885,
+        "accuracy_after": 0.9348385379701916,
+        "false_alarms": 0,
+        "detection_delay": null
+      }
+    ],
+    "ddm": [
+      {
+        "strategy": "ddm",
+        "accuracy": 0.9559215981381997,
+        "alarms": 2,
+        "model_updates": 4007,
+        "accuracy_before": 0.9669017053392079,
+        "accuracy_after": 0.8970014194464159,
+        "false_alarms": 1,
+        "detection_delay": 2240
+      },
+      {
+        "strategy": "ddm",
+        "accuracy": 0.9374986935345638,
+        "alarms": 1,
+        "model_updates": 2028,
+        "accuracy_before": 0.9595364254833724,
+        "accuracy_after": 0.8192423704755145,
+        "false_alarms": 0,
+        "detection_delay": 13607
+      },
+      {
+        "strategy": "ddm",
+        "accuracy": 0.9467031780207222,
+        "alarms": 9,
+        "model_updates": 18131,
+        "accuracy_before": 0.9570482669686624,
+        "accuracy_after": 0.8911905606813343,
+        "false_alarms": 0,
+        "detection_delay": 707
+      },
+      {
+        "strategy": "ddm",
+        "accuracy": 0.9481873227561891,
+        "alarms": 3,
+        "model_updates": 6043,
+        "accuracy_before": 0.9549403585924132,
+        "accuracy_after": 0.9119499645138396,
+        "false_alarms": 2,
+        "detection_delay": 807
+      },
+      {
+        "strategy": "ddm",
+        "accuracy": 0.885226140457228,
+        "alarms": 2,
+        "model_updates": 4028,
+        "accuracy_before": 0.9058550255015582,
+        "accuracy_after": 0.7745298083747338,
+        "false_alarms": 0,
+        "detection_delay": 16887
+      }
+    ],
+    "eddm": [
+      {
+        "strategy": "eddm",
+        "accuracy": 0.9422577116299811,
+        "alarms": 20,
+        "model_updates": 40363,
+        "accuracy_before": 0.9526505914542914,
+        "accuracy_after": 0.8864886444286728,
+        "false_alarms": 12,
+        "detection_delay": 1256
+      },
+      {
+        "strategy": "eddm",
+        "accuracy": 0.9387389647219493,
+        "alarms": 10,
+        "model_updates": 20175,
+        "accuracy_before": 0.9522290097790416,
+        "accuracy_after": 0.8663502484031228,
+        "false_alarms": 4,
+        "detection_delay": 4466
+      },
+      {
+        "strategy": "eddm",
+        "accuracy": 0.9455674240682288,
+        "alarms": 12,
+        "model_updates": 24205,
+        "accuracy_before": 0.9574450497218387,
+        "accuracy_after": 0.8818310858765082,
+        "false_alarms": 5,
+        "detection_delay": 3399
+      },
+      {
+        "strategy": "eddm",
+        "accuracy": 0.9297435147055749,
+        "alarms": 16,
+        "model_updates": 30374,
+        "accuracy_before": 0.9429376803088292,
+        "accuracy_after": 0.8589425124201562,
+        "false_alarms": 9,
+        "detection_delay": 5639
+      },
+      {
+        "strategy": "eddm",
+        "accuracy": 0.9402509807200541,
+        "alarms": 7,
+        "model_updates": 14081,
+        "accuracy_before": 0.9536012168004431,
+        "accuracy_after": 0.8686124911284598,
+        "false_alarms": 3,
+        "detection_delay": 8213
+      }
+    ],
+    "page_hinkley": [
+      {
+        "strategy": "page_hinkley",
+        "accuracy": 0.9352689925235338,
+        "alarms": 1,
+        "model_updates": 2016,
+        "accuracy_before": 0.9445909417803973,
+        "accuracy_after": 0.8852466288147622,
+        "false_alarms": 0,
+        "detection_delay": 243
+      },
+      {
+        "strategy": "page_hinkley",
+        "accuracy": 0.9526606604095682,
+        "alarms": 1,
+        "model_updates": 2015,
+        "accuracy_before": 0.9595364254833724,
+        "accuracy_after": 0.915764726756565,
+        "false_alarms": 0,
+        "detection_delay": 340
+      },
+      {
+        "strategy": "page_hinkley",
+        "accuracy": 0.9499850191963322,
+        "alarms": 1,
+        "model_updates": 2022,
+        "accuracy_before": 0.9570482669686624,
+        "accuracy_after": 0.91208303761533,
+        "false_alarms": 0,
+        "detection_delay": 237
+      },
+      {
+        "strategy": "page_hinkley",
+        "accuracy": 0.93400781788917,
+        "alarms": 1,
+        "model_updates": 2008,
+        "accuracy_before": 0.94775693749845,
+        "accuracy_after": 0.8602288857345635,
+        "false_alarms": 0,
+        "detection_delay": 251
+      },
+      {
+        "strategy": "page_hinkley",
+        "accuracy": 0.9195565682114314,
+        "alarms": 2,
+        "model_updates": 4033,
+        "accuracy_before": 0.9247270051995073,
+        "accuracy_after": 0.8918115684882896,
+        "false_alarms": 1,
+        "detection_delay": 351
+      }
+    ]
+  }
+}
